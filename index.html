@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Your Pattern — by Vishal Singh</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="logo" aria-hidden="true">◆</span>
+          <h1 class="title">Your Pattern</h1>
+        </div>
+        <div class="actions">
+          <input id="searchInput" class="input-ui search-input" type="search" placeholder="Search patterns..." aria-label="Search patterns" />
+          <button id="masonryToggle" class="btn ghost" aria-pressed="false" aria-label="Toggle masonry layout">
+            <span class="label">Masonry</span>
+          </button>
+          <button id="themeToggle" class="btn ghost" aria-label="Toggle dark mode">
+            <span class="icon" aria-hidden="true">🌙</span>
+            <span class="label">Theme</span>
+          </button>
+        </div>
+      </div>
+      <div class="container">
+        <nav id="tabs" class="tabs" aria-label="Categories">
+          <!-- Tabs injected by script.js -->
+        </nav>
+      </div>
+    </header>
+
+    <main id="content" class="container">
+      <section id="grid" class="grid">
+        <!-- Cards injected by script.js -->
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Built with ❤️ by <strong>Vishal Singh</strong> — Copy and use freely.</p>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <noscript>
+      <div class="noscript">This page requires JavaScript to load patterns.</div>
+    </noscript>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
