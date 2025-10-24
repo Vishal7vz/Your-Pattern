@@ -1,4 +1,4 @@
-# PatternVerse UI Library 🌈✨
+# YOURPATTERN UI Library 🌈✨
 
 A **modern, aesthetic UI component library** inspired by PatternCraft, featuring **glassmorphic cards, vibrant gradient backgrounds, and reusable HTML + Tailwind components**. Perfect for **web designers, developers, or anyone looking to add trendy UI patterns** to their projects.  
 
